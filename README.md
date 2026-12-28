@@ -2,6 +2,8 @@
 
 A professional-grade, WCA-compliant speedcubing timer and statistics tracker built in Python using `tkinter`. Designed to mirror the workflow and aesthetics of popular competitive timers like **csTimer**.
 
+![Speedcube Timer GUI Demo](Example.png)
+
 ---
 
 ## Features
